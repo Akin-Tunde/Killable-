@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.17+commit.8df45f5f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "kill",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Killable.sol": "Killable"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 100
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Killable.sol": {
+			"keccak256": "0x94a7004da76b457c2a335e8f2d5a31ae08b3d56877525efe3bc85c6b5af0f81a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://50607101d3cbdb64740aa50b1d5095abbd4cac9d6cbc9459e34e4d61a2cdeec2",
+				"dweb:/ipfs/QmeDH4QsNoe4C71KKbczM2hAFap97DZmG1ku4LDvpNH6fx"
+			]
+		}
+	},
+	"version": 1
+}
