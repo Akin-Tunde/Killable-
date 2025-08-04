@@ -1,0 +1,28 @@
+{
+  "name": "Killable",
+  "address": "0xc3224b5552a96a2d43e76f0d98c6feef4ad3367c",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "kill",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "filePath": "Killable/Killable.sol",
+  "pinnedAt": 1754297050809
+}
